@@ -2,4 +2,4 @@
 
 * [[Home]]
 * [[Inicio]]
-* [[Esquemas Seguridad]]
+* [[Esquema Seguridad]]
