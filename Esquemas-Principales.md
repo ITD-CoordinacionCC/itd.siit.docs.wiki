@@ -10,7 +10,7 @@ Gestiona el control de acceso, la autenticación de los usuarios del sistema y l
 * **`seguridad.roles`**: Catálogo de niveles de acceso (Administrador, Docente, Alumno).
 * **`seguridad.sesiones`**: Registro de tokens de acceso web, fechas de creación y caducidad.
 
-### Arquitectura de Acceso (ERD)
+### Arquitectura de Acceso (Falta poner el Original)
 ```mermaid
 erDiagram
     ROLES ||--o{ USUARIOS : "asignado a"
