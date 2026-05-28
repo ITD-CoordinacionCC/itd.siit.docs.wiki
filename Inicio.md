@@ -11,7 +11,7 @@
 El **Sistema Integral de Información** es el núcleo de datos diseñado para la modernización académica de la institución. Sustituye al sistema de dos décadas de antigüedad, optimizando la integridad referencial y la seguridad de la información.
 
 ## Contenido
-1. [Esquemas Principales](#esquemas-principales)
+1. [Esquemas Principales]()
 2. [Roles de Acceso](#roles-de-acceso)
 3. [Módulos Críticos](#módulos-críticos)
 
