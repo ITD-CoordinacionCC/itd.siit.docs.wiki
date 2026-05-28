@@ -1,4 +1,4 @@
-Esta sección detalla la estructura lógica de la base de datos PostgreSQL . Para facilitar su mantenimiento, escalabilidad y auditoría, la información del Sistema Integral se ha fragmentado en tres esquemas principales.
+Esta sección detalla la estructura lógica de la base de datos PostgreSQL 18. Para facilitar su mantenimiento, escalabilidad y auditoría, la información del Sistema Integral se ha fragmentado en tres esquemas principales.
 
 ---
 
