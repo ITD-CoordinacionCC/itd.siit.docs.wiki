@@ -18,7 +18,7 @@ El **Sistema Integral de Información** es el núcleo de datos diseñado para la
 ## Esquemas Principales
 La base de datos está fragmentada en esquemas lógicos para facilitar el mantenimiento y la auditoría.
 
-* [Esquema Seguridad]:(#esquema-seguridad) Control de accesos y tokens.(#esquema-seguridad)
+* [Esquema Seguridad]: Control de accesos y tokens.
 * **Escolares**: Gestión de grupos y horarios.
 * **Alumnos**: Expediente académico y datos personales.
 
