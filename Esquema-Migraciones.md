@@ -31,4 +31,4 @@ erDiagram
     SYBASE-ASE-16 ||--o{ MIGRACIONES-INFORMACION : "lee offset y límite"
     MIGRACIONES-INFORMACION ||--o{ POSTGRESQL-18 : "inserta datos por lotes"
     POSTGRESQL-18 ||--o{ MIGRACIONES-ANOMALIAS : "devuelve error de FK/Tipo"
-    MIGRACIONES-ANOMALIAS ||--o{ PAYLOAD-JSONB
+    MIGRACIONES-ANOMALIAS ||--o{ PAYLOAD-JSONB : "almacena registro crudo"
