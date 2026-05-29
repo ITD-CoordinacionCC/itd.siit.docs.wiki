@@ -8,7 +8,7 @@
 | **Depende de:** `catalogos`, `escolares` |
 | **Es dependencia de:** `seguridad`, `escolares`, `actividades_extraescolares`, `residencias` |
 
-## 📝 Descripción
+## Descripción
 El esquema **Recursos Humanos** centraliza la administración del personal de la institución. No solo almacena los datos maestros de los empleados (RFC, adscripción), sino que también gestiona la compleja estructura de **plazas y partidas presupuestales** (capítulos financieros), el control de horarios administrativos/docentes, las actividades de apoyo a la docencia y la bitácora operativa de **asistencia a las aulas**.
 
 ## Tablas que lo componen
