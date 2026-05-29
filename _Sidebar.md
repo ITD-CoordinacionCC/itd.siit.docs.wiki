@@ -1,5 +1,5 @@
 ### Índice del Sistema
-* [[Inicio | Home]]
+* [[Inicio | Inicio]]
 ###  Esquemas de Base de Datos
 *  [[Esquema Seguridad | Esquema-Seguridad]]
 *  [[Esquema Alumnos | Esquema-Alumnos]]
