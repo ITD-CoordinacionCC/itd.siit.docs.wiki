@@ -1,6 +1,6 @@
 # Esquema: Alumnos
 
-| 🎓 Detalles del Esquema |
+| Detalles del Esquema |
 | :--- |
 | **Nombre Técnico:** `alumnos` |
 | **Propósito:** Gestión integral del expediente y trayectoria del estudiante |
@@ -8,10 +8,10 @@
 | **Depende de:** `catalogos`, `escolares` |
 | **Es dependencia de:** `servicio_social`, `residencias`, `titulaciones`, `escolares` |
 
-## 📝 Descripción
+## Descripción
 Este esquema es el corazón del Sistema Integral de Información. Administra todo el ciclo de vida del estudiante desde que formaliza su inscripción hasta que egresa. Separa estratégicamente la identidad legal del alumno de su estatus académico, permitiendo un seguimiento preciso de sus calificaciones, historial, situación socioeconómica y equivalencias.
 
-## 🗃️ Tablas que lo componen
+## Tablas que lo componen
 
 **Datos Maestros y Personales:**
 * `alumnos_datos_personales`: Identidad legal, CURP, NSS y contacto.
@@ -39,7 +39,7 @@ Dado que es un esquema central, `alumnos` interactúa fuertemente con la oferta 
 2. **Con el esquema `escolares`:**
    * La tabla `historia_alumno` se enlaza con `escolares.grupos` y `escolares.planes_de_estudio` para validar exactamente en qué grupo y bajo qué retícula aprobó una asignatura.
 
-### 📊 Mapa de Relaciones Clave
+### Mapa de Relaciones Clave
 
 ```mermaid
 erDiagram
