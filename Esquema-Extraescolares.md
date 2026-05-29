@@ -1,4 +1,4 @@
-# Esquema: Actividades Extraescolares
+# Esquema: Extraescolares
 
 | Detalles del Esquema |
 | :--- |
