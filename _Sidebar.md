@@ -1,4 +1,4 @@
-### 📖 Índice del Sistema
+### Índice del Sistema
 * [[Inicio | Home]]
 ###  Esquemas de Base de Datos
 *  [[Esquema Seguridad | Esquema-Seguridad]]
