@@ -1,6 +1,6 @@
 ### 📖 Índice del Sistema
 * [[Inicio | Home]]
-* [[Optimización e Índices | Optimizacion-Migracion]]
+
 
 ###  Esquemas de Base de Datos
 *  [[Esquema Seguridad | Esquema-Seguridad]]
