@@ -8,7 +8,7 @@
 | **Depende de:** `catalogos`, `alumnos`, `recursos_humanos` |
 | **Es dependencia de:** `recursos_humanos`, `alumnos`, `residencias` |
 
-## 📝 Descripción
+## Descripción
 El esquema **Escolares** es el motor transaccional del Sistema Integral de Información. Mientras que el esquema `alumnos` guarda el expediente histórico, este esquema maneja el "día a día" de cada periodo escolar: la conformación de grupos, la selección de materias (carga académica), el control de pagos e inscripciones, y el registro de calificaciones parciales.
 
 ## Tablas que lo componen
