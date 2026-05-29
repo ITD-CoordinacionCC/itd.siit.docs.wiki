@@ -10,7 +10,7 @@ Representación visual de la arquitectura de la base de datos. *(Nota: Sube tus 
 
 * **[Diagrama Completo de Seguridad](./ruta-a-tu-imagen/der_seguridad.png)**: Muestra las relaciones entre usuarios, roles, accesos y permisos.
 * **[Diagrama Completo de Alumnos](./ruta-a-tu-imagen/der_alumnos.png)**: Ilustra la conexión entre los datos personales, académicos, socioeconómicos y el historial de calificaciones.
-
+* **[Diagrama Completo de recursos_humanos](./ruta-a-tu-imagen/der_seguridad.png)**
 ---
 
 ## 2. Convenciones de Nomenclatura
