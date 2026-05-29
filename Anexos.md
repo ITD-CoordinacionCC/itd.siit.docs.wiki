@@ -1,4 +1,4 @@
-# 📎 Anexos
+#  Anexos
 
 En esta sección se incluye información complementaria, diagramas, convenciones y recursos adicionales útiles para la administración, desarrollo y mantenimiento de la base de datos del Sistema Integral.
 
